@@ -1,0 +1,11 @@
+                     precision    recall  f1-score   support
+
+     Cache_Stampede       0.88      0.88      0.88       281
+ DB_Connection_Leak       0.89      0.89      0.89       283
+ Disk_IO_Bottleneck       0.91      0.88      0.90       389
+             Normal       0.92      0.91      0.92       764
+Resource_Exhaustion       0.87      0.95      0.91       283
+
+           accuracy                           0.90      2000
+          macro avg       0.90      0.90      0.90      2000
+       weighted avg       0.90      0.90      0.90      2000
